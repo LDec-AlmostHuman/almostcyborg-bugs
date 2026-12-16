@@ -1,0 +1,102 @@
+name: Wookie-Editor - bug report
+description: Something in Wookie-Editor does not work as it should, or a document looks wrong
+title: "[Wookie-Editor] "
+labels: ["bug", "project:wookie-editor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is for **Wookie-Editor**. Reports here are **public**, so please do not include passwords, personal
+        data or private text. For a private question, use the contact form on almostcyb.org instead.
+  - type: input
+    id: version
+    attributes:
+      label: App and Core version
+      description: Both are shown in the app under Settings, About.
+      placeholder: "e.g. App 2.0.1 (1), Core 0.5.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - iPhone
+        - iPad
+        - Mac (Apple silicon, iPad app)
+        - Android phone
+        - Android tablet
+        - Chromebook
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Model and system version
+      placeholder: "e.g. iPhone 16, iOS 18.5 or Pixel 9, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - OneView (the editor)
+        - Preview
+        - Split View
+        - Start screen
+        - Settings
+        - Somewhere else (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: keyboard
+    attributes:
+      label: Were you using a hardware keyboard?
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do just before it went wrong?
+      placeholder: |
+        1. Open a document
+        2. Type ...
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: sample
+    attributes:
+      label: Markdown sample (optional)
+      description: |
+        Paste a short piece of Markdown that shows the problem. This report is public: do not paste private or
+        confidential text. Make a short made-up example, or remove the private parts first.
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop images into this box, or paste them. Hide anything private first.
+    validations:
+      required: false
