@@ -1,0 +1,99 @@
+name: MD2Docs - bug report
+description: Something in MD2Docs does not work as it should, or a conversion looks wrong
+title: "[MD2Docs] "
+labels: ["bug", "project:md2docs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is for **MD2Docs**. Reports here are **public**, so please do not include passwords, personal
+        data or private documents. For a private question, use the contact form on almostcyb.org instead.
+  - type: input
+    id: version
+    attributes:
+      label: App and Core version
+      description: Both are shown in the app under Settings, About.
+      placeholder: "e.g. App 2.0.1 (1), Core 0.5.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - iPhone
+        - iPad
+        - Mac (Apple silicon, iPad app)
+        - Android phone
+        - Android tablet
+        - Chromebook
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Model and system version
+      placeholder: "e.g. iPhone 16, iOS 18.5 or Pixel 9, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: conversion
+    attributes:
+      label: What were you converting?
+      options:
+        - Markdown to Word
+        - Markdown to PDF
+        - Word to Markdown
+        - PDF to Markdown
+        - Scanned PDF (text recognition)
+        - Something else (describe below)
+    validations:
+      required: true
+  - type: input
+    id: pdf-settings
+    attributes:
+      label: For PDF output - "Draw diagrams" and paper size (optional)
+      placeholder: "e.g. Draw diagrams on, A4"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do just before it went wrong?
+      placeholder: |
+        1. Open a file
+        2. Tap ...
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file or text (optional)
+      description: |
+        A small file that shows the problem helps most. Drag and drop it here, or paste a short piece of Markdown.
+        This report is public: do not attach private or confidential documents. Make a short made-up example, or
+        remove the private parts first.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop images into this box, or paste them. Hide anything private first.
+    validations:
+      required: false
