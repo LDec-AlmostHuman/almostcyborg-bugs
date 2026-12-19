@@ -1,0 +1,73 @@
+name: Wookie-Note - bug report
+description: Something in Wookie-Note does not work as it should
+title: "[Wookie-Note] "
+labels: ["bug", "project:wookie-note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is for **Wookie-Note**. **This report is public.** Please do not attach recordings, transcripts or other
+        private content. For anything private use the contact form on almostcyb.org/support/wookie-note instead.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and system version
+      placeholder: "e.g. iPhone 16, iOS 26.2 or Galaxy A55, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Tap the logo in the app to see it.
+      placeholder: "e.g. 2.0.1 (94)"
+    validations:
+      required: false
+  - type: input
+    id: language
+    attributes:
+      label: Language of the recording
+      description: Only if the problem is about a recording or its text.
+      placeholder: "e.g. Polish"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem in a few sentences. Do not paste private transcripts.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do just before it went wrong?
+      placeholder: |
+        1. Open the app
+        2. Tap ...
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop images into this box, or paste them. Hide anything private first.
+    validations:
+      required: false
